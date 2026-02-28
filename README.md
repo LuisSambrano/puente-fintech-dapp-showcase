@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="./apps/web/public/images/logo.png" alt="Puente" width="200" />
 
-# Puente Fintech DApp: P2P Remittance System
+<!-- HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,6,11&height=200&section=header&text=Puente%20Fintech&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=35&desc=P2P%20Remittance%20System%20%7C%20DeFi%20%7C%20Open%20Source&descSize=18&descAlignY=55"/>
 
-[🇪🇸 Español](README.es.md) | [🇵🇹 Português](README.pt.md)
-
-<p align="center">
+<!-- BADGES -->
+<p>
+  <img src="https://img.shields.io/badge/Type-DApp-blueviolet?style=for-the-badge" alt="Type: DApp"/>
   <img src="https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js" alt="Next.js" />
   <img src="https://img.shields.io/badge/TypeScript-Strict-blue?style=for-the-badge&logo=typescript" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Celo-Blockchain-FCFF52?style=for-the-badge&logo=celo&logoColor=black" alt="Celo" />
@@ -13,7 +13,20 @@
   <a href="https://doi.org/10.5281/zenodo.18775409"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.18775409.svg" alt="DOI" /></a>
 </p>
 
+<!-- LANGUAGE SWITCHER -->
+<p>
+  <a href="./README.md"><img src="https://img.shields.io/badge/🇺🇸_English-Selected-blue?style=flat-square" alt="English"/></a>
+  <a href="./README.es.md"><img src="https://img.shields.io/badge/🇪🇸_Español-Available-lightgrey?style=flat-square" alt="Español"/></a>
+  <a href="./README.pt.md"><img src="https://img.shields.io/badge/🇧🇷_Português-Available-lightgrey?style=flat-square" alt="Português"/></a>
+</p>
+
 </div>
+
+---
+
+**A decentralized Peer-to-Peer (P2P) remittance application leveraging cUSD stablecoins, non-custodial wallets, and SocialConnect identity mapping.**
+
+---
 
 ## 🏛️ Project Abstract
 
