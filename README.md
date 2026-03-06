@@ -48,6 +48,13 @@ Integrates Celo's Open Data Identity Standard (ODIS) allowing the resolution of 
 
 Employs Privy to instantiate embedded, non-custodial wallets linked to standard authentication methods (Email, OTP). This isolates cryptographic complexity from the end-user while maintaining absolute sovereign control over funds.
 
+### 4. Zero Trust Security Architecture
+
+Implements strict Webhook & API Zero Trust directives to protect against financial exploits and resource exhaustion:
+
+- **Volumetric Defenses (Circuit Breakers):** Global IP-based rate limiting on public webhooks and User-based rate limiting on authenticated endpoints using Upstash Redis to prevent Sybil attacks and ODIS quota exhaustion.
+- **Data Minimization:** Explicit constraint of database query scopes to prevent over-fetching sensitive identity information.
+
 ---
 
 ## 🏗️ Technical Architecture Overview
